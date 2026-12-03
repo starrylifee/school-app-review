@@ -1,0 +1,4 @@
+interface:
+  display_name: "수업 앱 점검"
+  short_description: "수업 앱의 약관·처리방침과 학교 심의용 HWPX·PDF를 만듭니다"
+  default_prompt: "$school-app-review 이 폴더의 교육용 앱을 읽고 개인정보 처리방침·이용약관을 푸터에 연결한 뒤 학교 심의 준비용 체크리스트를 HWPX와 PDF로 만들어 줘."
